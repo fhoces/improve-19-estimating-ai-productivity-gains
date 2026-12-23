@@ -1,0 +1,23 @@
+soc,group,hourly_wage
+11-0000,Management,68
+13-0000,Business and financial operations,45
+15-0000,Computer and mathematical,56
+17-0000,Architecture and engineering,50
+19-0000,"Life, physical and social science",43
+21-0000,Community and social service,30
+23-0000,Legal,66
+25-0000,"Education, training and library",32
+27-0000,"Arts, design, entertainment, sports and media",37
+29-0000,Healthcare practitioners and technical,51
+31-0000,Healthcare support,19
+33-0000,Protective service,29
+35-0000,Food preparation and serving,17
+37-0000,Building and grounds cleaning and maintenance,19
+39-0000,Personal care and service,19
+41-0000,Sales and related,26
+43-0000,Office and administrative support,24
+45-0000,"Farming, fishing and forestry",20
+47-0000,Construction and extraction,31
+49-0000,"Installation, maintenance and repair",30
+51-0000,Production,24
+53-0000,Transportation and material moving,23

@@ -1,0 +1,3 @@
+2025-09-01: 2475 tasks in the file, 579 with 0.015 percent or more (printed as 0.02), 577 linked; median task saving from means 85.7; total 0.140, 1.32 percent a year
+2025-10-01: 2577 tasks in the file, 599 with 0.015 percent or more (printed as 0.02), 597 linked; median task saving from means 85.9; total 0.144, 1.36 percent a year
+2025-11-01: 2459 tasks in the file, 612 with 0.015 percent or more (printed as 0.02), 610 linked; median task saving from means 86.2; total 0.146, 1.37 percent a year

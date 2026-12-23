@@ -1,0 +1,75 @@
+A. The last step on printed values: OEWS and the printed ln ratio (the authors' step, their values)
+   jobs 154.08M vs 154.1M; wage bill 10.463T vs 10.46T; 826 occupations
+                                        occupation  jobs  jobs_printed   bill  bill_printed  part  part_printed  compounded
+                               Software developers  1.65          1.65 239.18        239.18 0.344          0.34       0.339
+                    General and operation managers  3.58          3.58 477.16        477.16 0.102          0.10       0.102
+Market research analysts and marketing specialists  0.86          0.86  74.47         74.47 0.090          0.09       0.090
+                         Secondary school teachers  1.07          1.07  79.05         79.05 0.062          0.06       0.062
+                                           Lawyers  0.75          0.75 136.66        136.66 0.059          0.06       0.059
+                  Customer service representatives  2.73          2.73 123.70        123.70 0.051          0.05       0.051
+                               Retail salespersons  3.80          3.80 141.18        141.18 0.049          0.05       0.048
+         Computer and information systems managers  0.65          0.65 121.44        121.44 0.044          0.04       0.044
+                                Marketing managers  0.38          0.38  66.03         66.03 0.044          0.04       0.044
+                        Elementary school teachers  1.39          1.39  97.24         97.24 0.036          0.04       0.036
+   the ten together: 0.0881 of the printed total 0.196 (45 percent). The other occupations are not printed.
+   annual rate from a total of 0.1955: compounded 1.802, divided by ten 1.955, exp then compounded 1.974; printed 1.80
+   annual rate from a total of 0.196: compounded 1.806, divided by ten 1.960, exp then compounded 1.979; printed 1.80
+   annual rate from a total of 0.1965: compounded 1.810, divided by ten 1.965, exp then compounded 1.984; printed 1.80
+
+B. ln ratio by occupation: stand-in inputs against Figure 7
+                                        occupation  printed  default  at_200  ratio_default  ratio_200
+                               Software developers    1.507    1.966   1.966          1.305      1.305
+                    General and operation managers    0.224    0.305   0.000          1.363      0.000
+Market research analysts and marketing specialists    1.271    0.926   0.859          0.728      0.676
+                         Secondary school teachers    0.820    1.008   0.820          1.230      1.000
+                                           Lawyers    0.451    0.440   0.440          0.975      0.975
+                  Customer service representatives    0.431    0.766   0.766          1.776      1.776
+                               Retail salespersons    0.360    0.591   0.476          1.643      1.322
+         Computer and information systems managers    0.379    0.307   0.307          0.809      0.809
+                                Marketing managers    0.697    0.936   0.936          1.342      1.342
+                        Elementary school teachers    0.384    0.374   0.232          0.975      0.604
+   the ten: default 46 percent of the total, at 200 46, printed 45
+   largest parts at 200: Software Developers 22.8; Customer Service Representatives 4.6; Retail Salespersons 3.3; Secondary School Teachers, Except Special and Career/Technical Education 3.1; Market Research Analysts and Marketing Specialists 3.1; Marketing Managers 3.0; Lawyers 2.9; Financial Managers 2.7; Management Analysts 2.6; Office Clerks, General 2.0
+
+Parts of the total (p. 17), percent: yearly rate of the occupation over the yearly rate of the economy
+                                        occupation  part_text_pct  from_figure7  ours  ours_by_ten_year_sums
+                               Software developers             19          18.8  20.5                   19.0
+                    General and operation managers              6           5.6   6.4                    5.9
+Market research analysts and marketing specialists              5           5.0   3.1                    2.8
+                  Customer service representatives              4           2.8   4.2                    3.8
+                         Secondary school teachers              3           3.4   3.5                    3.2
+
+C. Time per task and time shares: stand-ins against Figures 4 and 9
+ fig                                             task  matches  records  alone_printed  alone  saving_printed  saving  share_printed  share
+   9       Develop and direct software system testing        1      841            NaN    3.2            86.0    91.8           11.0    NaN
+   9       Modify existing software to correct errors        2    59739            NaN    2.0            76.0    87.5           22.0   17.9
+   9          Coordinate software system installation        0        0            NaN    NaN             NaN     NaN            4.0    NaN
+   9                Supervise the work of programmers        0        0            NaN    NaN             NaN     NaN            2.0    1.2
+   9               Recommend, select, and help locate        1     1095            NaN    1.0            80.0    91.7           12.0   14.5
+   9             Answer questions regarding the store        1      174            NaN    0.2            80.0    83.3            6.0    6.4
+   9             Compute sales prices, total purchase        0        0            NaN    NaN             NaN     NaN           10.0   12.9
+   9                                  Ticket, arrange        1       23            NaN    1.0             NaN    86.7            5.0    9.7
+   9               Confer with customers by telephone        2      258            NaN    0.5            73.0    75.0           38.0   37.5
+   9            Keep records of customer interactions        1      293            NaN    0.5            47.0    80.0            9.0   15.3
+   9         Check to ensure that appropriate changes        0        0            NaN    NaN             NaN     NaN            5.0    5.6
+   9         Determine charges for services requested        0        0            NaN    NaN             NaN     NaN            5.0    5.6
+   9 Advise students on academic and vocational curri        4     2366            NaN    2.5            93.0    86.7            1.0    NaN
+   9 Plan and conduct activities for a balanced progr        1      199            NaN    1.5            82.0    92.2            5.0    5.1
+   9     Initiate, facilitate, and moderate classroom        1      257            NaN    0.8             NaN    80.0            3.0    NaN
+   9         Establish and enforce rules for behavior        0        0            NaN    NaN             NaN     NaN            2.0    3.1
+   4 Develop curricula and plan course content and me        1      538            4.5    5.5            96.0    95.2            NaN    NaN
+   4 Compile bibliographies of specialized materials         1      291            2.5    3.0            93.0    95.6            NaN    NaN
+   4 Troubleshoot problems involving office equipment        1    11363            0.3    0.5            56.0    73.3            NaN    NaN
+   4 Prepare tables, graphs, fact sheets, and written        1      669            2.8    3.0            91.0    92.8            NaN    NaN
+   4 Prepare invoices, reports, memos, letters, finan        1      609            1.2    2.0            87.0    90.0            NaN    NaN
+   4 Advise students on academic and vocational curri        4     2366            1.6    2.5            83.0    86.7            NaN    NaN
+   4 Interpret data on price, yield, stability, futur        1      245            0.8    0.8            80.0    82.2            NaN    NaN
+   4 Provide students with information on such topics        1      443            0.4    1.0            75.0    88.3            NaN    NaN
+   4 Compose, type, and distribute meeting notes, rou        1      173            0.3    0.5            61.0    76.7            NaN    NaN
+   savings: 17 pairs, mean absolute gap 8.5 points, correlation 0.79
+   time shares: 12 pairs, mean absolute gap 2.0 points, correlation 0.97
+   median over tasks with 150 records of the median saving: 89.3 vs 81 (Figure 6)
+   median over tasks with 200 records of the median saving: 89.3 vs 81 (Figure 6)
+
+D. Mean hourly wage of the 22 major groups: OEWS against the table on p. 11
+   22 of 22 equal after rounding to the dollar

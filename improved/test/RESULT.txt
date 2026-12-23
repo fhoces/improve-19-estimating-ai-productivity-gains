@@ -1,0 +1,8 @@
+passed	linking rules 1 to 5
+passed	an occupation without annual pay is left out
+passed	wage shares sum to one, equal split
+passed	weighted sum, unused task zero, undefined ratio zero
+passed	second task enters at 150 records, not at 200
+passed	chance of 15 records in a draw
+passed	annual rate, both rules
+passed	part of the total: yearly rate over yearly rate

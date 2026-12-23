@@ -1,0 +1,41 @@
+CHECKS AGAINST THE NOTE, 2026-12-23, second check the same day. Pages are those of its PDF edition. Ours: out/run.txt, out/compare.txt, out/monthly.txt, out/second.txt, out/third.txt.
+
+A. The authors' last step on their printed values (no stand-in)
+1  jobs and wage bill of ten occupations       20 of 20 equal to Figure 7 (p. 15)                                        passed
+2  all jobs, wage bill                         154.08M vs 154.1M; $10.463T vs $10.46T (Figure 7)                         passed
+3  yearly part of ten occupations              10 of 10 round to the printed value, from the printed ln ratios           passed
+4  annual rate from the printed total 0.196    1.806 compounded vs 1.80; the unrounded total can be 0.1955 (1.802)       passed
+   The ten occupations are 45 percent of the total. The rest is not printed, so 1.8 cannot be computed from printed values.
+
+B. MAIN OUTPUT with both private inputs replaced by stand-ins (rule: rounds to 1.8 or within 4 percent of 1.80)
+5  default, tasks with 0.015 percent           2.15 vs 1.80 (+19 percent); ten-year total 0.237 vs 0.196                 FAILED
+   VERDICT: the chain runs and misses.
+6  variant, tasks with 0.02 percent            1.82 vs 1.80 (+0.9 percent); total 0.197 vs 0.196                         circular, NOT a match:
+   the authors of the later report chose 0.02 percent because it gives 1.8 on this same file (its note 6, p. 52)
+7  variant, every task in the file             5.07 vs "roughly 5" (later report, note 6, p. 52)                         passed
+
+C. The stand-ins against values the note prints
+8  time shares, Figure 9                       12 pairs, mean gap 2.0 points, correlation 0.97                           close
+9  time savings by task, Figures 4 and 9       17 pairs, mean gap 8.5 points, correlation 0.79; 15 of 17 are higher here  too high
+10 median saving over tasks                    89.3 vs 81 percent (Figure 6, p. 13)                                      failed, too high
+11 ln ratio of ten occupations, Figure 7       0.73 to 1.78 times the printed one, correlation 0.89                      failed, 2 of 10 within 4 percent
+12 parts of the total (p. 17)                  software 20.5 vs 19; general managers 6.4 vs about 6; market research 3.1 vs 5;
+                                               customer service 4.2 vs 4; secondary teachers 3.5 vs 3 percent            2 of 5 passed
+   (corrected at the second check: the first version compared shares of the ten-year sum, 19.0, 5.9, 2.8, 3.8 and 3.2, with parts that
+   the note computes on yearly rates: 0.34 over 1.80 is 19 percent, while the sums give 17.6. The main result does not use this.)
+   The note's own Figure 7 gives 2.8 percent for customer service, not the 4 of its p. 17.
+   With 0.02 percent general and operations managers get no gain at all, against 0.224 printed.
+
+D. Code
+13 made-up tables with answers worked by hand  8 of 8                                                                    passed
+14 second implementation sharing no code       2.1491 and 1.8161, equal to four decimals                                 passed
+
+E. Added at the second check
+15 mean hourly wage of the 22 major groups     22 of 22 equal to the table on p. 11, in whole dollars                    passed
+16 third computation, exact text only, codes   0.18666 and 0.18666 (ten-year total)                                      passed
+   that OEWS publishes one by one
+17 all outputs made again in a clean copy      equal byte for byte                                                       passed
+
+DIAGNOSTIC (not used to change a default)
+- The miss fits the time savings, not the weights. A saving of 81 percent is an ln ratio of 1.66; the stand-in's 89.3 percent is 2.23, a third more.
+- The monthly file gives 1.32, 1.36 and 1.37 for September, October and November 2025. It has means only, another classifier and other O*NET tasks.

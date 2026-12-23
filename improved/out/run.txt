@@ -1,0 +1,12 @@
+records 999875, tasks 3168
+                                                                         variant tasks  ten_year_total  percent_a_year  percent_a_year_if_divided_by_ten
+                                    DEFAULT: tasks with 0.015 percent of records   711           0.237           2.149                             2.369
+                               default, five occupations without annual pay kept   711           0.237           2.148                             2.368
+                tasks with 0.02 percent (chosen by the later report to give 1.8)   578           0.197           1.816                             1.972
+                                       chance of 15 records in a draw of 100,000                 0.242           2.193                             2.422
+                                every task in the file (15 records of 1 million)  3168           0.639           5.067                             6.393
+                                                                      mean times   711           0.260           2.342                             2.605
+                                                           exact text links only   711           0.190           1.757                             1.902
+                                        equal time per task (no stand-in shares)   711           0.153           1.434                             1.530
+default, the first of the O*NET codes on one OEWS code takes its whole wage bill   711           0.244           2.207                             2.440
+              default, occupations without a task list left out of the wage bill   711           0.240           2.173                             2.399
