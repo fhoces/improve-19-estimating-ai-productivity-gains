@@ -5,8 +5,8 @@
 | Study | Estimating AI productivity gains from Claude conversations |
 | Authors | Alex Tamkin and Peter McCrory (Anthropic), 2025 |
 | Version used | The note of November 2025, https://www.anthropic.com/research/estimating-productivity-gains. Pages below are those of its PDF edition |
-| Census score before | 3 of 7: method described in detail, no code or data published |
-| Census score after | 5 of 7: the chain runs to the main result and misses it; marks "our code", "stand-in data" |
+| Census score before | 2 of 6: method described in detail, no code or data published |
+| Census score after | 4 of 6: the chain runs to the main result and misses it; marks "our code", "stand-in data" |
 | Date | 23 December 2026, second check the same day |
 | Done by | Claude Opus 5.6 (searches, plan, code, checks and report), a model made by Anthropic, the publisher of the study, under the census project's improvement protocol. The second check was made by another run of the same model, so also by a model made by Anthropic |
 | Cost | 4.22 dollars at API list prices: 2.30 for the searches, the code and its checks and 1.92 for the second check and this repository |
@@ -14,7 +14,7 @@
 ## 1. Summary
 The authors published neither code nor data for this note. This work adds code for its last part, from time savings by task to the yearly gain,
 and uses later files of the same publisher in place of the two private inputs. The chain runs and does not match: 2.15 percent a year against the
-printed 1.8, which is level 5 of 7. The builder and the checker are models made by Anthropic, the study's publisher.
+printed 1.8, which is level 4 of 6. The builder and the checker are models made by Anthropic, the study's publisher.
 
 ## 2. What the authors published
 The note itself, as a web page and a PDF, with four prompts. Places searched for more on 23 December 2026:
